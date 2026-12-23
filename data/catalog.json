@@ -1331,16 +1331,6 @@
       "image": "assets/products/AO5766101_ANTRACI.jpg"
     },
     {
-      "id": "B5365101_BLACK",
-      "code": "B5365101",
-      "color": "BLACK",
-      "title": "The Oversize Jacket",
-      "size": "S, M, L, XL",
-      "price": "69.0",
-      "category": "JACKET",
-      "image": "assets/products/B5365101_BLACK.jpg"
-    },
-    {
       "id": "B5474102_BLACK",
       "code": "B5474102",
       "color": "BLACK",
@@ -1391,67 +1381,6 @@
       "image": "assets/products/C5473101_BLACK.jpg"
     },
     {
-      "id": "C5672101_BLUE",
-      "code": "C5672101",
-      "color": "BLUE",
-      "title": "The Baloon Jacket",
-      "size": "S, M, L",
-      "price": "82.0",
-      "category": "JACKET",
-      "image": "assets/products/C5672101_BLUE.jpg"
-    },
-    {
-      "id": "C5672103_NAVY_BLUE",
-      "code": "C5672103",
-      "color": "NAVY_BLUE",
-      "title": "The Baloon Jacket",
-      "size": "S, M, M, L",
-      "price": "76.0",
-      "category": "JACKET",
-      "brand": "DISHE",
-      "image": "assets/products/C5672103_NAVY_BLUE.jpg"
-    },
-    {
-      "id": "C5749101_BEIGE",
-      "code": "C5749101",
-      "color": "BEIGE",
-      "title": "The Oversize Jacket",
-      "size": "S, M, L, XL",
-      "price": "85.0",
-      "category": "JACKET",
-      "image": "assets/products/C5749101_BEIGE.jpg"
-    },
-    {
-      "id": "C5749101_BLACK",
-      "code": "C5749101",
-      "color": "BLACK",
-      "title": "The Oversize Jacket",
-      "size": "S, M, L, XL",
-      "price": "85.0",
-      "category": "JACKET",
-      "image": "assets/products/C5749101_BLACK.jpg"
-    },
-    {
-      "id": "C5750101_BEIGE",
-      "code": "C5750101",
-      "color": "BEIGE",
-      "title": "The Oversize Jacket",
-      "size": "S, M, L, XL",
-      "price": "85.0",
-      "category": "JACKET",
-      "image": "assets/products/C5750101_BEIGE.jpg"
-    },
-    {
-      "id": "C5750101_BLACK",
-      "code": "C5750101",
-      "color": "BLACK",
-      "title": "The Oversize Jacket",
-      "size": "S, M, L, XL",
-      "price": "85.0",
-      "category": "JACKET",
-      "image": "assets/products/C5750101_BLACK.jpg"
-    },
-    {
       "id": "C5779101_BLUE",
       "code": "C5779101",
       "color": "BLUE",
@@ -1500,56 +1429,6 @@
       "price": "82.0",
       "category": "JACKET",
       "image": "assets/products/C5787102_BLUE.jpg"
-    },
-    {
-      "id": "C5790101_BROWN",
-      "code": "C5790101",
-      "color": "BROWN",
-      "title": "The Jacket",
-      "size": "S, M, L, XL",
-      "price": "74.0",
-      "category": "JACKET",
-      "image": "assets/products/C5790101_BROWN.jpg"
-    },
-    {
-      "id": "C5790101_GREEN",
-      "code": "C5790101",
-      "color": "GREEN",
-      "title": "The Jacket",
-      "size": "S, M, L, XL",
-      "price": "74.0",
-      "category": "JACKET",
-      "image": "assets/products/C5790101_GREEN.jpg"
-    },
-    {
-      "id": "C5791101_BLACK",
-      "code": "C5791101",
-      "color": "BLACK",
-      "title": "The Jacket",
-      "size": "S, M, L, XL",
-      "price": "79",
-      "category": "JACKET",
-      "image": "assets/products/C5791101_BLACK.jpg"
-    },
-    {
-      "id": "C5791101_GREEN",
-      "code": "C5791101",
-      "color": "GREEN",
-      "title": "The Jacket",
-      "size": "S, M, L, XL",
-      "price": "79",
-      "category": "JACKET",
-      "image": "assets/products/C5791101_GREEN.jpg"
-    },
-    {
-      "id": "C5791101_LIGHT_BROWN",
-      "code": "C5791101",
-      "color": "LIGHT_BROWN",
-      "title": "The Jacket",
-      "size": "S, M, L, XL",
-      "price": "79",
-      "category": "JACKET",
-      "image": "assets/products/C5791101_LIGHT_BROWN.jpg"
     },
     {
       "id": "C5792101_BLACK",
@@ -1666,56 +1545,6 @@
       "image": "assets/products/S5672101_BLUE.jpg"
     },
     {
-      "id": "A355101_BEIGE",
-      "code": "A355101",
-      "color": "BEIGE",
-      "title": "The Pant",
-      "size": "36, 38, 40, 42",
-      "price": "48.0",
-      "category": "PANTS",
-      "image": "assets/products/A355101_BEIGE.jpg"
-    },
-    {
-      "id": "A355101_BLACK",
-      "code": "A355101",
-      "color": "BLACK",
-      "title": "The Pant",
-      "size": "36, 38, 40, 42",
-      "price": "48.0",
-      "category": "PANTS",
-      "image": "assets/products/A355101_BLACK.jpg"
-    },
-    {
-      "id": "A356101_BEIGE",
-      "code": "A356101",
-      "color": "BEIGE",
-      "title": "The Palazzo Pant",
-      "size": "36, 38, 40, 42",
-      "price": "49.0",
-      "category": "PANTS",
-      "image": "assets/products/A356101_BEIGE.jpg"
-    },
-    {
-      "id": "A356101_BLACK",
-      "code": "A356101",
-      "color": "BLACK",
-      "title": "The Palazzo Pant",
-      "size": "36, 38, 40, 42",
-      "price": "49.0",
-      "category": "PANTS",
-      "image": "assets/products/A356101_BLACK.jpg"
-    },
-    {
-      "id": "A397101_BLUE",
-      "code": "A397101",
-      "color": "BLUE",
-      "title": "The Pant",
-      "size": "26, 27, 28, 29, 30",
-      "price": "56.0",
-      "category": "PANTS",
-      "image": "assets/products/A397101_BLUE.jpg"
-    },
-    {
       "id": "C231101_BLACK",
       "code": "C231101",
       "color": "BLACK",
@@ -1760,28 +1589,6 @@
       "image": "assets/products/C403101_BLUE.jpg"
     },
     {
-      "id": "C409101_BROWN",
-      "code": "C409101",
-      "color": "BROWN",
-      "title": "The Baggy Style Pant",
-      "size": "26, 27, 28, 29, 30",
-      "price": "56.0",
-      "category": "PANTS",
-      "image": "assets/products/C409101_BROWN.jpg",
-      "brand": "DISHE"
-    },
-    {
-      "id": "C409101_GREEN",
-      "code": "C409101",
-      "color": "GREEN",
-      "title": "The Baggy Style Pant",
-      "size": "26, 27, 28, 29, 30",
-      "price": "56.0",
-      "category": "PANTS",
-      "image": "assets/products/C409101_GREEN.jpg",
-      "brand": "DISHE"
-    },
-    {
       "id": "C410101_BLACK",
       "code": "C410101",
       "color": "BLACK",
@@ -1791,17 +1598,6 @@
       "category": "PANTS",
       "brand": "DISHE",
       "image": "assets/products/C410101_BLACK.jpg"
-    },
-    {
-      "id": "C410101_BLUE",
-      "code": "C410101",
-      "color": "BLUE",
-      "title": "The Frida Pant",
-      "size": "26-27-28-29-30",
-      "price": "54.0",
-      "category": "PANTS",
-      "brand": "DISHE",
-      "image": "assets/products/C410101_BLUE.jpg"
     },
     {
       "id": "C414101_BLUE",
@@ -1846,16 +1642,6 @@
       "image": "assets/products/C416101_RED.jpg"
     },
     {
-      "id": "C417101_BLUE",
-      "code": "C417101",
-      "color": "BLUE",
-      "title": "The Barrel Style Pant",
-      "size": "26, 27, 28, 29, 30",
-      "price": "57",
-      "category": "PANTS",
-      "image": "assets/products/C417101_BLUE.jpg"
-    },
-    {
       "id": "C420101_BLUE",
       "code": "C420101",
       "color": "BLUE",
@@ -1864,16 +1650,6 @@
       "price": "58.0",
       "category": "PANTS",
       "image": "assets/products/C420101_BLUE.jpg"
-    },
-    {
-      "id": "C421102_NAVY_BLUE",
-      "code": "C421102",
-      "color": "NAVY_BLUE",
-      "title": "The Merry Baloon Style Pant",
-      "size": "26, 27, 28, 29, 30",
-      "price": "56.0",
-      "category": "PANTS",
-      "image": "assets/products/C421102_NAVY_BLUE.jpg"
     },
     {
       "id": "C423101_BLACK",
@@ -1928,17 +1704,6 @@
       "image": "assets/products/C428101_BLACK.jpg"
     },
     {
-      "id": "C428101_BURGUNDY",
-      "code": "C428101",
-      "color": "BURGUNDY",
-      "title": "The Pant Frida Style",
-      "size": "26, 27, 28, 29, 30",
-      "price": "54.0",
-      "category": "PANTS",
-      "brand": "DISHE",
-      "image": "assets/products/C428101_BURGUNDY.jpg"
-    },
-    {
       "id": "C428101_GREEN",
       "code": "C428101",
       "color": "GREEN",
@@ -1967,36 +1732,6 @@
       "price": "56.0",
       "category": "PANTS",
       "image": "assets/products/C430101_BLACK.jpg"
-    },
-    {
-      "id": "C430101_BURGUNDY",
-      "code": "C430101",
-      "color": "BURGUNDY",
-      "title": "The Frida Style Pant",
-      "size": "26, 27, 28, 29, 30",
-      "price": "56.0",
-      "category": "PANTS",
-      "image": "assets/products/C430101_BURGUNDY.jpg"
-    },
-    {
-      "id": "C432101_GREEN",
-      "code": "C432101",
-      "color": "GREEN",
-      "title": "The Merry Style Baloon Pant",
-      "size": "26, 27, 28, 29, 30",
-      "price": "56.0",
-      "category": "PANTS",
-      "image": "assets/products/C432101_GREEN.jpg"
-    },
-    {
-      "id": "C432101_WINE",
-      "code": "C432101",
-      "color": "WINE",
-      "title": "The Merry Style Baloon Pant",
-      "size": "26, 27, 28, 29, 30",
-      "price": "56.0",
-      "category": "PANTS",
-      "image": "assets/products/C432101_WINE.jpg"
     },
     {
       "id": "C433101_BLACK",
@@ -2071,16 +1806,6 @@
       "brand": "DISHE"
     },
     {
-      "id": "C446101_GREEN",
-      "code": "C446101",
-      "color": "GREEN",
-      "title": "The Pant Wide Leg Style",
-      "size": "26, 27, 28, 29, 30",
-      "price": "54.0",
-      "category": "PANTS",
-      "image": "assets/products/C446101_GREEN.jpg"
-    },
-    {
       "id": "C447101_BLACK",
       "code": "C447101",
       "color": "BLACK",
@@ -2089,17 +1814,6 @@
       "price": "58.0",
       "category": "PANTS",
       "image": "assets/products/C447101_BLACK.jpg",
-      "brand": "DISHE"
-    },
-    {
-      "id": "C447101_BLUE",
-      "code": "C447101",
-      "color": "BLUE",
-      "title": "The Boyfriend Pant",
-      "size": "26, 27, 28, 29, 30",
-      "price": "58.0",
-      "category": "PANTS",
-      "image": "assets/products/C447101_BLUE.jpg",
       "brand": "DISHE"
     },
     {
@@ -2113,16 +1827,6 @@
       "image": "assets/products/C453101_BLACK.jpg"
     },
     {
-      "id": "C453101_BLUE",
-      "code": "C453101",
-      "color": "BLUE",
-      "title": "The Pant Wide Leg Style",
-      "size": "26, 27, 28, 29, 30",
-      "price": "55",
-      "category": "PANTS",
-      "image": "assets/products/C453101_BLUE.jpg"
-    },
-    {
       "id": "C459101_BLUE",
       "code": "C459101",
       "color": "BLUE",
@@ -2131,17 +1835,6 @@
       "price": "56.0",
       "category": "PANTS",
       "image": "assets/products/C459101_BLUE.jpg"
-    },
-    {
-      "id": "C461101_BLUE",
-      "code": "C461101",
-      "color": "BLUE",
-      "title": "The Boyfriend Pant",
-      "size": "26, 27, 28, 29, 30",
-      "price": "56.0",
-      "category": "PANTS",
-      "brand": "DISHE",
-      "image": "assets/products/C461101_BLUE.jpg"
     },
     {
       "id": "C462101_BLACK",
@@ -2184,39 +1877,6 @@
       "price": "56.0",
       "category": "PANTS",
       "image": "assets/products/C466101_BLUE.jpg"
-    },
-    {
-      "id": "C467101_BLACK",
-      "code": "C467101",
-      "color": "BLACK",
-      "title": "The Skinny Pant",
-      "size": "26, 27, 28, 29, 30",
-      "price": "53.0",
-      "category": "PANTS",
-      "image": "assets/products/C467101_BLACK.jpg",
-      "brand": "DISHE"
-    },
-    {
-      "id": "C469101_BLACK",
-      "code": "C469101",
-      "color": "BLACK",
-      "title": "The Skinny Pant",
-      "size": "26, 27, 28, 29, 30",
-      "price": "55.0",
-      "category": "PANTS",
-      "brand": "DISHE",
-      "image": "assets/products/C469101_BLACK.jpg"
-    },
-    {
-      "id": "C470101_BLACK",
-      "code": "C470101",
-      "color": "BLACK",
-      "title": "The Megan Style Pant",
-      "size": "26, 27, 28, 29, 30",
-      "price": "57.0",
-      "category": "PANTS",
-      "brand": "DISHE",
-      "image": "assets/products/C470101_BLACK.jpg"
     },
     {
       "id": "C470101_BLUE",
@@ -2311,377 +1971,6 @@
       "price": "46.0",
       "category": "PANTS",
       "image": "assets/products/S219101_BLUE.jpg"
-    },
-    {
-      "id": "S816101_BLACK",
-      "code": "S816101",
-      "color": "BLACK",
-      "title": "The Skinny Pant",
-      "size": "26, 27, 28, 29, 30",
-      "price": "53.0",
-      "category": "PANTS",
-      "image": "assets/products/S816101_BLACK.jpg"
-    },
-    {
-      "id": "S858108_BLACK",
-      "code": "S858108",
-      "color": "BLACK",
-      "title": "The Skinny Pant",
-      "size": "26, 27, 28, 29, 30",
-      "price": "41.0",
-      "category": "PANTS",
-      "image": "assets/products/S858108_BLACK.jpg"
-    },
-    {
-      "id": "S910101_BLACK",
-      "code": "S910101",
-      "color": "BLACK",
-      "title": "The Pant Flora Style",
-      "size": "26, 27, 28, 29, 30",
-      "price": "53.0",
-      "category": "PANTS",
-      "image": "assets/products/S910101_BLACK.jpg"
-    },
-    {
-      "id": "CO00382101_BLACK",
-      "code": "CO00382101",
-      "color": "BLACK",
-      "title": "The Knitwear Suit",
-      "size": "S, M, L, XL",
-      "price": "69.0",
-      "category": "KNITWEAR",
-      "image": "assets/products/CO00382101_BLACK.jpg"
-    },
-    {
-      "id": "CO00382101_ECRU",
-      "code": "CO00382101",
-      "color": "ECRU",
-      "title": "The Knitwear Suit",
-      "size": "S, M, L, XL",
-      "price": "69.0",
-      "category": "KNITWEAR",
-      "image": "assets/products/CO00382101_ECRU.jpg"
-    },
-    {
-      "id": "CO00382101_PINK",
-      "code": "CO00382101",
-      "color": "PINK",
-      "title": "The Knitwear Suit",
-      "size": "S, M, L, XL",
-      "price": "69.0",
-      "category": "KNITWEAR",
-      "image": "assets/products/CO00382101_PINK.jpg"
-    },
-    {
-      "id": "CO00386101_BLACK",
-      "code": "CO00386101",
-      "color": "BLACK",
-      "title": "The Knitwear Suit",
-      "size": "S, M, L, XL",
-      "price": "69.0",
-      "category": "KNITWEAR",
-      "image": "assets/products/CO00386101_BLACK.jpg"
-    },
-    {
-      "id": "CO00386101_PINK",
-      "code": "CO00386101",
-      "color": "PINK",
-      "title": "The Knitwear Suit",
-      "size": "S, M, L, XL",
-      "price": "69.0",
-      "category": "KNITWEAR",
-      "image": "assets/products/CO00386101_PINK.jpg"
-    },
-    {
-      "id": "CO00386101_YELLOW",
-      "code": "CO00386101",
-      "color": "YELLOW",
-      "title": "The Knitwear Suit",
-      "size": "S, M, L, XL",
-      "price": "69.0",
-      "category": "KNITWEAR",
-      "image": "assets/products/CO00386101_YELLOW.jpg"
-    },
-    {
-      "id": "CO00389101_BLACK",
-      "code": "CO00389101",
-      "color": "BLACK",
-      "title": "The Knit Wear",
-      "size": "S, M, L, XL",
-      "price": "66.0",
-      "category": "KNITWEAR",
-      "image": "assets/products/CO00389101_BLACK.jpg"
-    },
-    {
-      "id": "CO00389101_BROWN",
-      "code": "CO00389101",
-      "color": "BROWN",
-      "title": "The Knit Wear",
-      "size": "S, M, L, XL",
-      "price": "66.0",
-      "category": "KNITWEAR",
-      "image": "assets/products/CO00389101_BROWN.jpg"
-    },
-    {
-      "id": "CO00389101_BURGUNDY",
-      "code": "CO00389101",
-      "color": "BURGUNDY",
-      "title": "The Knit Wear",
-      "size": "S, M, L, XL",
-      "price": "66.0",
-      "category": "KNITWEAR",
-      "image": "assets/products/CO00389101_BURGUNDY.jpg"
-    },
-    {
-      "id": "CO00389101_ECRU",
-      "code": "CO00389101",
-      "color": "ECRU",
-      "title": "The Knit Wear",
-      "size": "S, M, L, XL",
-      "price": "66.0",
-      "category": "KNITWEAR",
-      "image": "assets/products/CO00389101_ECRU.jpg"
-    },
-    {
-      "id": "CO00389101_PINK",
-      "code": "CO00389101",
-      "color": "PINK",
-      "title": "The Knit Wear",
-      "size": "S, M, L, XL",
-      "price": "66.0",
-      "category": "KNITWEAR",
-      "image": "assets/products/CO00389101_PINK.jpg"
-    },
-    {
-      "id": "CO00390101_BLACK",
-      "code": "CO00390101",
-      "color": "BLACK",
-      "title": "The Knit Wear",
-      "size": "S, M, L, XL",
-      "price": "52.0",
-      "category": "KNITWEAR",
-      "brand": "DISHE",
-      "image": "assets/products/CO00390101_BLACK.jpg"
-    },
-    {
-      "id": "CO00396101_BLACK",
-      "code": "CO00396101",
-      "color": "BLACK",
-      "title": "The Knit Wear",
-      "size": "S, M, L, XL",
-      "price": "45.0",
-      "category": "KNITWEAR",
-      "image": "assets/products/CO00396101_BLACK.jpg"
-    },
-    {
-      "id": "CO00401101_BLACK",
-      "code": "CO00401101",
-      "color": "BLACK",
-      "title": "The Knit Wear",
-      "size": "S, M, L, XL",
-      "price": "63",
-      "category": "KNITWEAR",
-      "image": "assets/products/CO00401101_BLACK.jpg"
-    },
-    {
-      "id": "CO00401101_BROWN",
-      "code": "CO00401101",
-      "color": "BROWN",
-      "title": "The Knit Wear",
-      "size": "S, M, L, XL",
-      "price": "63",
-      "category": "KNITWEAR",
-      "image": "assets/products/CO00401101_BROWN.jpg"
-    },
-    {
-      "id": "CO00401101_BURGUNDY",
-      "code": "CO00401101",
-      "color": "BURGUNDY",
-      "title": "The Knit Wear",
-      "size": "S, M, L, XL",
-      "price": "63",
-      "category": "KNITWEAR",
-      "image": "assets/products/CO00401101_BURGUNDY.jpg"
-    },
-    {
-      "id": "CO00401101_NAVY_BLUE",
-      "code": "CO00401101",
-      "color": "NAVY_BLUE",
-      "title": "The Knit Wear",
-      "size": "S, M, L, XL",
-      "price": "63",
-      "category": "KNITWEAR",
-      "image": "assets/products/CO00401101_NAVY_BLUE.jpg"
-    },
-    {
-      "id": "CO00403101_BLACK",
-      "code": "CO00403101",
-      "color": "BLACK",
-      "title": "The Knit Wear",
-      "size": "S, M, L, XL",
-      "price": "52.0",
-      "category": "KNITWEAR",
-      "image": "assets/products/CO00403101_BLACK.jpg"
-    },
-    {
-      "id": "CO00403101_ECRU",
-      "code": "CO00403101",
-      "color": "ECRU",
-      "title": "The Knit Wear",
-      "size": "S, M, L, XL",
-      "price": "52.0",
-      "category": "KNITWEAR",
-      "image": "assets/products/CO00403101_ECRU.jpg"
-    },
-    {
-      "id": "CO00403101_RED",
-      "code": "CO00403101",
-      "color": "RED",
-      "title": "The Knit Wear",
-      "size": "S, M, L, XL",
-      "price": "52.0",
-      "category": "KNITWEAR",
-      "image": "assets/products/CO00403101_RED.jpg"
-    },
-    {
-      "id": "CO00403101_YELLOW",
-      "code": "CO00403101",
-      "color": "YELLOW",
-      "title": "The Knit Wear",
-      "size": "S, M, L, XL",
-      "price": "52.0",
-      "category": "KNITWEAR",
-      "image": "assets/products/CO00403101_YELLOW.jpg"
-    },
-    {
-      "id": "CO00404101_BLACK",
-      "code": "CO00404101",
-      "color": "BLACK",
-      "title": "The Knit Wear",
-      "size": "S, M, L, XL",
-      "price": "47.0",
-      "category": "KNITWEAR",
-      "image": "assets/products/CO00404101_BLACK.jpg"
-    },
-    {
-      "id": "CO00404101_NAVYBLUE",
-      "code": "CO00404101",
-      "color": "NAVYBLUE",
-      "title": "The Knit Wear",
-      "size": "S, M, L, XL",
-      "price": "47.0",
-      "category": "KNITWEAR",
-      "image": "assets/products/CO00404101_NAVYBLUE.jpg"
-    },
-    {
-      "id": "CO00406101_BLACK",
-      "code": "CO00406101",
-      "color": "BLACK",
-      "title": "The Knit Wear",
-      "size": "S, M, L, XL",
-      "price": "49.0",
-      "category": "KNITWEAR",
-      "image": "assets/products/CO00406101_BLACK.jpg"
-    },
-    {
-      "id": "CO00407101_ECRU",
-      "code": "CO00407101",
-      "color": "ECRU",
-      "title": "The Knit Suit",
-      "size": "S, M, L, XL",
-      "price": "74.0",
-      "category": "KNITWEAR",
-      "image": "assets/products/CO00407101_ECRU.jpg"
-    },
-    {
-      "id": "CO00407101_MINK",
-      "code": "CO00407101",
-      "color": "MINK",
-      "title": "The Knit Suit",
-      "size": "S, M, L, XL",
-      "price": "74.0",
-      "category": "KNITWEAR",
-      "image": "assets/products/CO00407101_MINK.jpg"
-    },
-    {
-      "id": "CO00407101_PINK",
-      "code": "CO00407101",
-      "color": "PINK",
-      "title": "The Knit Suit",
-      "size": "S, M, L, XL",
-      "price": "74.0",
-      "category": "KNITWEAR",
-      "image": "assets/products/CO00407101_PINK.jpg"
-    },
-    {
-      "id": "CO00412101_BROWN",
-      "code": "CO00412101",
-      "color": "BROWN",
-      "title": "The Knit Wear",
-      "size": "S, M, L, XL",
-      "price": "59.0",
-      "category": "KNITWEAR",
-      "image": "assets/products/CO00412101_BROWN.jpg"
-    },
-    {
-      "id": "CO00412101_ECRU",
-      "code": "CO00412101",
-      "color": "ECRU",
-      "title": "The Knit Wear",
-      "size": "S, M, L, XL",
-      "price": "59.0",
-      "category": "KNITWEAR",
-      "image": "assets/products/CO00412101_ECRU.jpg"
-    },
-    {
-      "id": "CO00412101_PINK",
-      "code": "CO00412101",
-      "color": "PINK",
-      "title": "The Knit Wear",
-      "size": "S, M, L, XL",
-      "price": "59.0",
-      "category": "KNITWEAR",
-      "image": "assets/products/CO00412101_PINK.jpg"
-    },
-    {
-      "id": "CO00412101_PLUM",
-      "code": "CO00412101",
-      "color": "PLUM",
-      "title": "The Knit Wear",
-      "size": "S, M, L, XL",
-      "price": "59.0",
-      "category": "KNITWEAR",
-      "image": "assets/products/CO00412101_PLUM.jpg"
-    },
-    {
-      "id": "CO00414101_BLACK",
-      "code": "CO00414101",
-      "color": "BLACK",
-      "title": "The Knit Wear",
-      "size": "S, M, L, XL",
-      "price": "36.0",
-      "category": "KNITWEAR",
-      "image": "assets/products/CO00414101_BLACK.jpg"
-    },
-    {
-      "id": "CO00414101_BROWN",
-      "code": "CO00414101",
-      "color": "BROWN",
-      "title": "The Knit Wear",
-      "size": "S, M, L, XL",
-      "price": "36.0",
-      "category": "KNITWEAR",
-      "image": "assets/products/CO00414101_BROWN.jpg"
-    },
-    {
-      "id": "CO00414101_ECRU",
-      "code": "CO00414101",
-      "color": "ECRU",
-      "title": "The Knit Wear",
-      "size": "S, M, L, XL",
-      "price": "36.0",
-      "category": "KNITWEAR",
-      "image": "assets/products/CO00414101_ECRU.jpg"
     },
     {
       "id": "CO00414101_PINK",
@@ -2978,16 +2267,6 @@
       "image": "assets/products/A1531103_ECRU.jpg"
     },
     {
-      "id": "B1653101_BLACK",
-      "code": "B1653101",
-      "color": "BLACK",
-      "title": "The Oversize Shirt",
-      "size": "S, M, L, XL",
-      "price": "52.0",
-      "category": "SHIRT",
-      "image": "assets/products/B1653101_BLACK.jpg"
-    },
-    {
       "id": "B1686101_BLACK",
       "code": "B1686101",
       "color": "BLACK",
@@ -3008,16 +2287,6 @@
       "image": "assets/products/B1686102_BLACK.jpg"
     },
     {
-      "id": "B1686106_BLACK",
-      "code": "B1686106",
-      "color": "BLACK",
-      "title": "The Oversize Shirt",
-      "size": "S, M, L, XL",
-      "price": "57.0",
-      "category": "SHIRT",
-      "image": "assets/products/B1686106_BLACK.jpg"
-    },
-    {
       "id": "B1690101_BLACK",
       "code": "B1690101",
       "color": "BLACK",
@@ -3026,16 +2295,6 @@
       "price": "44.0",
       "category": "SHIRT",
       "image": "assets/products/B1690101_BLACK.jpg"
-    },
-    {
-      "id": "B1690102_BLACK",
-      "code": "B1690102",
-      "color": "BLACK",
-      "title": "The Oversize Shirt",
-      "size": "S, M, L, XL",
-      "price": "57.0",
-      "category": "SHIRT",
-      "image": "assets/products/B1690102_BLACK.jpg"
     },
     {
       "id": "C1520101_BLACK",
@@ -3078,38 +2337,6 @@
       "image": "assets/products/C1530101_WHITE.jpg"
     },
     {
-      "id": "C1532101_BLACK",
-      "code": "C1532101",
-      "color": "BLACK",
-      "title": "The Shirt",
-      "size": "S, M, L, XL",
-      "price": "51.0",
-      "category": "SHIRT",
-      "image": "assets/products/C1532101_BLACK.jpg"
-    },
-    {
-      "id": "C1532101_GREEN",
-      "code": "C1532101",
-      "color": "GREEN",
-      "title": "The Shirt",
-      "size": "S, M, L, XL",
-      "price": "51.0",
-      "category": "SHIRT",
-      "brand": "DISHE",
-      "image": "assets/products/C1532101_GREEN.jpg"
-    },
-    {
-      "id": "C1532101_KHAKI",
-      "code": "C1532101",
-      "color": "KHAKI",
-      "title": "The Shirt",
-      "size": "S, M, L, XL",
-      "price": "51.0",
-      "category": "SHIRT",
-      "brand": "DISHE",
-      "image": "assets/products/C1532101_KHAKI.jpg"
-    },
-    {
       "id": "C1533101_BLACK",
       "code": "C1533101",
       "color": "BLACK",
@@ -3120,16 +2347,6 @@
       "image": "assets/products/C1533101_BLACK.jpg"
     },
     {
-      "id": "C1533101_KHAKI",
-      "code": "C1533101",
-      "color": "KHAKI",
-      "title": "The Shirt",
-      "size": "S, M, L, XL",
-      "price": "48.0",
-      "category": "SHIRT",
-      "image": "assets/products/C1533101_KHAKI.jpg"
-    },
-    {
       "id": "C1534102_BURGUNDY",
       "code": "C1534102",
       "color": "BURGUNDY",
@@ -3138,16 +2355,6 @@
       "price": "52.0",
       "category": "SHIRT",
       "image": "assets/products/C1534102_BURGUNDY.jpg"
-    },
-    {
-      "id": "C1534102_DARK_BROWN",
-      "code": "C1534102",
-      "color": "DARK_BROWN",
-      "title": "The Shirt",
-      "size": "S, M, L, XL",
-      "price": "52.0",
-      "category": "SHIRT",
-      "image": "assets/products/C1534102_DARK_BROWN.jpg"
     },
     {
       "id": "C1534102_YELLOW",
@@ -3170,36 +2377,6 @@
       "image": "assets/products/C1539102_BLACK.jpg"
     },
     {
-      "id": "C1539102_NAVY_BLUE",
-      "code": "C1539102",
-      "color": "NAVY_BLUE",
-      "title": "The Oversize Shirt",
-      "size": "S, M, L, XL",
-      "price": "48.0",
-      "category": "SHIRT",
-      "image": "assets/products/C1539102_NAVY_BLUE.jpg"
-    },
-    {
-      "id": "C1539102_WHITE",
-      "code": "C1539102",
-      "color": "WHITE",
-      "title": "The Oversize Shirt",
-      "size": "S, M, L, XL",
-      "price": "48.0",
-      "category": "SHIRT",
-      "image": "assets/products/C1539102_WHITE.jpg"
-    },
-    {
-      "id": "C1540101_NAVYBLUE",
-      "code": "C1540101",
-      "color": "NAVYBLUE",
-      "title": "The Oversize Shirt",
-      "size": "S, M, L, XL",
-      "price": "62.0",
-      "category": "SHIRT",
-      "image": "assets/products/C1540101_NAVYBLUE.jpg"
-    },
-    {
       "id": "C1540101_RED2",
       "code": "C1540101",
       "color": "RED2",
@@ -3209,16 +2386,6 @@
       "category": "SHIRT",
       "brand": "DISHE",
       "image": "assets/products/C1540101_RED2.jpg"
-    },
-    {
-      "id": "C1540101_TERRACOTTA",
-      "code": "C1540101",
-      "color": "TERRACOTTA",
-      "title": "The Oversize Shirt",
-      "size": "S, M, L, XL",
-      "price": "62.0",
-      "category": "SHIRT",
-      "image": "assets/products/C1540101_TERRACOTTA.jpg"
     },
     {
       "id": "C1540102_RED",
@@ -3249,16 +2416,6 @@
       "price": "52.0",
       "category": "SHIRT",
       "image": "assets/products/C1541101_KHAKI.jpg"
-    },
-    {
-      "id": "C1541101_RED",
-      "code": "C1541101",
-      "color": "RED",
-      "title": "The Shirt",
-      "size": "S, M, L, XL",
-      "price": "52",
-      "category": "SHIRT",
-      "image": "assets/products/C1541101_RED.jpg"
     },
     {
       "id": "C1541102_BURGUNDY",
@@ -3299,36 +2456,6 @@
       "price": "34.0",
       "category": "SHIRT",
       "image": "assets/products/U1591101_BLACK.jpg"
-    },
-    {
-      "id": "A3601101_NAVYBLUE",
-      "code": "A3601101",
-      "color": "NAVYBLUE",
-      "title": "The Skirt",
-      "size": "36, 38, 40, 42",
-      "price": "56.0",
-      "category": "SKIRT",
-      "image": "assets/products/A3601101_NAVYBLUE.jpg"
-    },
-    {
-      "id": "A3604101_BEIGE",
-      "code": "A3604101",
-      "color": "BEIGE",
-      "title": "The Skirt",
-      "size": "36, 38, 40, 42",
-      "price": "49.0",
-      "category": "SKIRT",
-      "image": "assets/products/A3604101_BEIGE.jpg"
-    },
-    {
-      "id": "A3604101_BLACK",
-      "code": "A3604101",
-      "color": "BLACK",
-      "title": "The Skirt",
-      "size": "36, 38, 40, 42",
-      "price": "49.0",
-      "category": "SKIRT",
-      "image": "assets/products/A3604101_BLACK.jpg"
     },
     {
       "id": "C3620101_BLUE",
@@ -4858,57 +3985,6 @@
       "image": "assets/products/C1500102_RED.jpg"
     },
     {
-      "id": "C2355_BLACK",
-      "code": "C2355",
-      "color": "BLACK",
-      "title": "The Outerwear",
-      "size": "S, M, L, XL",
-      "price": "180.0",
-      "category": "OUTFIT",
-      "image": "assets/products/C2355_BLACK.jpg"
-    },
-    {
-      "id": "C2374_BEIGE",
-      "code": "C2374",
-      "color": "BEIGE",
-      "title": "The Outerwear",
-      "size": "S, M, L, XL",
-      "price": "145.0",
-      "category": "OUTFIT",
-      "image": "assets/products/C2374_BEIGE.jpg"
-    },
-    {
-      "id": "C2420_BEIGE",
-      "code": "C2420",
-      "color": "BEIGE",
-      "title": "The Outerwear",
-      "size": "S, M, L, XL",
-      "price": "135.0",
-      "category": "OUTFIT",
-      "image": "assets/products/C2420_BEIGE.jpg"
-    },
-    {
-      "id": "C2573_BROWN",
-      "code": "C2573",
-      "color": "BROWN",
-      "title": "The Outerwear",
-      "size": "S, M, L, XL",
-      "price": "195.0",
-      "category": "OUTFIT",
-      "image": "assets/products/C2573_BROWN.jpg"
-    },
-    {
-      "id": "C5480_TOBACCO",
-      "code": "C5480",
-      "color": "TOBACCO",
-      "title": "The Coat",
-      "size": "S, M, L, XL",
-      "price": "145.0",
-      "category": "OUTFIT",
-      "brand": "DISHE",
-      "image": "assets/products/C5480_TOBACCO.jpg"
-    },
-    {
       "id": "C5522102_BEIGE",
       "code": "C5522102",
       "color": "BEIGE",
@@ -5019,16 +4095,6 @@
       "price": "98.0",
       "category": "OUTFIT",
       "image": "assets/products/C5900101_GREEN.jpg"
-    },
-    {
-      "id": "C5900101_RED",
-      "code": "C5900101",
-      "color": "RED",
-      "title": "The Coat",
-      "size": "S, M, L, XL",
-      "price": "98.0",
-      "category": "OUTFIT",
-      "image": "assets/products/C5900101_RED.jpg"
     },
     {
       "id": "C5901101_ECRU",
@@ -5152,16 +4218,6 @@
       "image": "assets/products/C5902101_RED.jpg"
     },
     {
-      "id": "C5903101_ANTHRA",
-      "code": "C5903101",
-      "color": "ANTHRA",
-      "title": "The Coat",
-      "size": "S, M, L, XL",
-      "price": "153.0",
-      "category": "OUTFIT",
-      "image": "assets/products/C5903101_ANTHRA.jpg"
-    },
-    {
       "id": "C5904101_BEIGE",
       "code": "C5904101",
       "color": "BEIGE",
@@ -5210,16 +4266,6 @@
       "price": "99.0",
       "category": "OUTFIT",
       "image": "assets/products/C5904101_GRAY.jpg"
-    },
-    {
-      "id": "C5905101_BEIGE",
-      "code": "C5905101",
-      "color": "BEIGE",
-      "title": "The Coat",
-      "size": "STD4",
-      "price": "104.0",
-      "category": "OUTFIT",
-      "image": "assets/products/C5905101_BEIGE.jpg"
     },
     {
       "id": "C5905101_BLACK",
@@ -5452,26 +4498,6 @@
       "image": "assets/products/C5911101_NAVY_BLUE.jpg"
     },
     {
-      "id": "C5912101_BLACK",
-      "code": "C5912101",
-      "color": "BLACK",
-      "title": "The Coat",
-      "size": "36, 38, 40, 42",
-      "price": "128.0",
-      "category": "OUTFIT",
-      "image": "assets/products/C5912101_BLACK.jpg"
-    },
-    {
-      "id": "C5912101_BROWN",
-      "code": "C5912101",
-      "color": "BROWN",
-      "title": "The Coat",
-      "size": "36, 38, 40, 42",
-      "price": "128.0",
-      "category": "OUTFIT",
-      "image": "assets/products/C5912101_BROWN.jpg"
-    },
-    {
       "id": "C5912101_MINK",
       "code": "C5912101",
       "color": "MINK",
@@ -5532,17 +4558,6 @@
       "category": "OUTFIT",
       "brand": "DISHE",
       "image": "assets/products/C5914101_BROWN.jpg"
-    },
-    {
-      "id": "C5914101_BURGUNDY",
-      "code": "C5914101",
-      "color": "BURGUNDY",
-      "title": "The Coat",
-      "size": "36, 38, 40, 42",
-      "price": "149.0",
-      "category": "OUTFIT",
-      "brand": "DISHE",
-      "image": "assets/products/C5914101_BURGUNDY.jpg"
     },
     {
       "id": "C5914101_CAMEL",
@@ -5614,17 +4629,6 @@
       "price": "125.0",
       "category": "OUTFIT",
       "image": "assets/products/C5918101_NAVYBLUE.jpg"
-    },
-    {
-      "id": "C608_BROWN",
-      "code": "C608",
-      "color": "BROWN",
-      "title": "The Outerwear",
-      "size": "S, M, L, XL",
-      "price": "285.0",
-      "category": "OUTFIT",
-      "brand": "DISHE",
-      "image": "assets/products/C608_BROWN.jpg"
     },
     {
       "id": "CKASHE21_BROWN",
